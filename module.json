@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 2,
+  "id": "com.dopehub.clock",
+  "name": "Часы и аптайм",
+  "version": "1.0.0",
+  "kind": "program",
+  "summary": "Отдельная небольшая программа: текущее время, дата и время работы компьютера с момента загрузки.",
+  "description": "Это не панель внутри хаба, а самостоятельное приложение со своим окном. DopeHub скачивает и обновляет его файлы, запускает процесс по кнопке и может остановить его. Программа работает независимо и не требует Node.js: используется встроенный в Windows PowerShell и WinForms.",
+  "author": "DopeHub",
+  "category": "Программы",
+  "icon": "clock",
+  "accent": "#7DD3FC",
+  "repo": "zomb1ch/dopehub-clock",
+  "homepage": "https://github.com/zomb1ch/dopehub-clock",
+  "license": "MIT",
+  "minHubVersion": "0.2.0",
+  "timeoutMs": 10000,
+  "permissions": ["launch"],
+  "run": {
+    "command": "powershell.exe",
+    "args": ["-NoProfile", "-ExecutionPolicy", "Bypass", "-STA", "-File", "scripts/clock.ps1"],
+    "elevation": "none"
+  }
+}

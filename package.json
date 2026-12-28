@@ -1,0 +1,13 @@
+{
+  "name": "dopehub-module-clock",
+  "scripts": {
+    "pack": "node scripts/pack.mjs"
+  },
+  "private": true,
+  "description": "Часы и аптайм — внешняя программа-модуль DopeHub",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "fflate": "0.8.2"
+  }
+}
